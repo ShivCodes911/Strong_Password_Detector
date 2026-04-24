@@ -15,7 +15,7 @@ def check_password_strength(password):
     else:
         feedback.append("Password should be at least 8 characters long.")
 
-    # Uppercase check
+    # Uppercase checking
     if re.search(r'[A-Z]', password):
         score += 1
     else:
